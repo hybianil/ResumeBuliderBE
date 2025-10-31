@@ -1,0 +1,55 @@
+{
+  "resumeDatas": [
+    {
+      "id": "47e9",
+      "Name": "Hybi",
+      "Job": "web dev",
+      "Location": "Kollam",
+      "Email": "hybianil68@gmail.com",
+      "PhoneNumber": "98765432",
+      "GitLink": "poiuhgfds",
+      "Linkedin": "o9i8uytfrd",
+      "Portfolio": "olkjhbgvc",
+      "courseName": "jn",
+      "collegeName": "sdfg",
+      "university": "edfg",
+      "yearOfPassout": "edrftg",
+      "jobOfWork": "jon",
+      "companyName": "sdergtyh",
+      "locationOfWork": "sdfg",
+      "durationOfWork": "sdfg",
+      "summary": "qwsegtyu",
+      "skills": [
+        "React",
+        "Node",
+        "MongoDB",
+        "Angular"
+      ]
+    },
+    {
+      "id": "b5d6",
+      "Name": "Hybi",
+      "Job": "web",
+      "Location": "tvm",
+      "Email": "dfvb",
+      "PhoneNumber": "dfvg",
+      "GitLink": "erfg",
+      "Linkedin": "fgvb",
+      "Portfolio": "dfcvb",
+      "courseName": "wedrf",
+      "collegeName": "fvb ",
+      "university": "dcv",
+      "yearOfPassout": "erfg",
+      "jobOfWork": "edfe",
+      "companyName": "df",
+      "locationOfWork": "edrfg",
+      "durationOfWork": "edfgv",
+      "summary": "frtgbhefg",
+      "skills": [
+        "React",
+        "Node",
+        "Express"
+      ]
+    }
+  ]
+}
